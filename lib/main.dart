@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:hive_ce_flutter/adapters.dart';
 import 'package:todolist/model/todo.dart';
-import 'package:todolist/screens/main_screen.dart';
+// import 'package:todolist/screens/main_screen.dart';
+import 'package:todolist/screens/splashscreen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -17,7 +18,6 @@ void main() async {
       statusBarBrightness: Brightness.dark, // For iOS
     ),
   );
-  await Future.delayed(const Duration(seconds: 2));
   runApp(MyApp());
 }
 
@@ -31,7 +31,7 @@ class MyApp extends StatelessWidget {
       themeMode: ThemeMode.system,
       darkTheme: ThemeData.dark(),
       theme: ThemeData.light(),
-      home: const MainScreen(),
+      home: const Splashscreen(),
     );
   }
 }

@@ -80,8 +80,8 @@ class TodoTile extends StatelessWidget {
               checkColor: Colors.white,
               activeColor: Colors.blueAccent,
               side: const BorderSide(color: Colors.white, width: 2),
-              fillColor: MaterialStateProperty.resolveWith<Color?>((
-                Set<MaterialState> states,
+              fillColor: WidgetStateProperty.resolveWith<Color?>((
+                Set<WidgetState> states,
               ) {
                 return const Color.fromARGB(255, 30, 37, 72);
               }),
